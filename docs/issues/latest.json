@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-11-27",
-  "good_thing": "(Aotea/Great Barrier Island, New Zealand): Eleven threatened niho taniwha, or chevron skinks, returned to the island’s Glenfern Sanctuary on November 23. Descended from three injured skinks cared for at Auckland Zoo for nearly 30 years, they were released with bamboo refuges and tiny tail transmitters to help conservation workers learn how they settle back into forest life.",
+  "issue_id": "2026-11-28",
+  "good_thing": "(Pasadena, California): Caltech researchers have developed light-activated “BrainBots,” nanorobots that crossed the blood-brain barrier in mice. When activated, they delivered about five times more medication to the brain than nonactivated counterparts. The work is early-stage animal research, not a human treatment.",
   "current_header": "on_this_day",
-  "current_or_history": "On November 27, 1895, Alfred Nobel signed his final will at the Swedish-Norwegian Club in Paris. He wrote it himself and signed before four Swedish witnesses, none of them lawyers, directing most of his estate toward the prizes that became the Nobel Prizes.",
-  "tiny_fact": "Tree shrews are neither rodents nor true shrews, despite the name. They are a distinct group of small mammals native to Southeast Asian forests.",
-  "thought": "You do not have to make the whole day meaningful for one small part of it to matter.",
+  "current_or_history": "On November 28, 1895, six motorized vehicles set out from Chicago’s Jackson Park on a 54-mile round trip to Evanston and back through snow. J. Frank Duryea won in just over 10 hours, averaging roughly 7.3 mph, in what the Library of Congress describes as the first American automobile race.",
+  "tiny_fact": "Cephalopods, including octopuses, squid, and cuttlefish, have three hearts. Two branchial hearts send oxygen-depleted blood to the gills, while a systemic heart circulates oxygenated blood through the body; their copper-based hemocyanin makes their blood blue.",
+  "thought": "You do not have to make the whole journey quickly for it to count.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "New Zealand Department of Conservation",
-      "descriptor": "Official November 23, 2026 release on eleven chevron skinks returning to Aotea/Great Barrier Island",
-      "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-zealands-longest-lizard-returned-to-wild/"
+      "name": "Caltech",
+      "descriptor": "November 25, 2026 report on BrainBots crossing the blood-brain barrier in mice",
+      "url": "https://www.caltech.edu/about/news/tiny-robots-deliver-treatments-to-the-brain"
     },
     {
       "block": "current_or_history",
-      "name": "Nobel Prize",
-      "descriptor": "Official account of Alfred Nobel’s final will, dated and signed November 27, 1895",
-      "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-house-in-paris/"
+      "name": "Library of Congress",
+      "descriptor": "Today in History entry documenting the 1895 Chicago Times-Herald automobile race",
+      "url": "https://www.loc.gov/item/today-in-history/november-28/"
     },
     {
       "block": "tiny_fact",
-      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
-      "descriptor": "Official keeper article explaining that tree shrews are neither rodents nor true shrews",
-      "url": "https://www.nationalzoo.si.edu/animals/news/ask-keeper-can-you-guess-my-favorite-zoo-animal"
+      "name": "Smithsonian Ocean",
+      "descriptor": "Explanation of cephalopod circulation and copper-based blue blood",
+      "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
     }
   ]
 }
