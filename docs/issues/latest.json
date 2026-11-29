@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-11-28",
-  "good_thing": "(Pasadena, California): Caltech researchers have developed light-activated “BrainBots,” nanorobots that crossed the blood-brain barrier in mice. When activated, they delivered about five times more medication to the brain than nonactivated counterparts. The work is early-stage animal research, not a human treatment.",
+  "issue_id": "2026-11-29",
+  "good_thing": "(Parkersburg, West Virginia): A Salvation Army call for delivery drivers on Thanksgiving brought about 20 extra volunteers within 15 minutes. Starting with roughly 50 volunteers, the team had completed more than 400 meal deliveries by 11 a.m. and expected to serve about 1,250 meals through deliveries, takeout, shelter meals, and nearby counties.",
   "current_header": "on_this_day",
-  "current_or_history": "On November 28, 1895, six motorized vehicles set out from Chicago’s Jackson Park on a 54-mile round trip to Evanston and back through snow. J. Frank Duryea won in just over 10 hours, averaging roughly 7.3 mph, in what the Library of Congress describes as the first American automobile race.",
-  "tiny_fact": "Cephalopods, including octopuses, squid, and cuttlefish, have three hearts. Two branchial hearts send oxygen-depleted blood to the gills, while a systemic heart circulates oxygenated blood through the body; their copper-based hemocyanin makes their blood blue.",
-  "thought": "You do not have to make the whole journey quickly for it to count.",
+  "current_or_history": "On November 29, 1832, Amos Bronson Alcott wrote to his mother to celebrate the birth of his second daughter, Louisa May Alcott, who arrived on his own birthday. He kept journals of his daughters’ growth, and before Louisa turned two he noted her unusual energy, will, and practical talent.",
+  "tiny_fact": "Gila monsters can store enough fat in their tails and bodies that they need to eat only about three or four times a year.",
+  "thought": "You do not have to finish every thought today; some can wait quietly for tomorrow.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "Caltech",
-      "descriptor": "November 25, 2026 report on BrainBots crossing the blood-brain barrier in mice",
-      "url": "https://www.caltech.edu/about/news/tiny-robots-deliver-treatments-to-the-brain"
+      "name": "West Virginia Press Association / The Parkersburg News and Sentinel",
+      "descriptor": "Report on Thanksgiving meal volunteers and deliveries in the Mid-Ohio Valley, published November 27, 2026.",
+      "url": "https://wvpress.org/breaking-news/volunteers-share-thanksgiving-meals-across-mid-ohio-valley/"
     },
     {
       "block": "current_or_history",
       "name": "Library of Congress",
-      "descriptor": "Today in History entry documenting the 1895 Chicago Times-Herald automobile race",
-      "url": "https://www.loc.gov/item/today-in-history/november-28/"
+      "descriptor": "Today in History entry documenting Louisa May Alcott’s November 29, 1832 birth and her father’s letter and journals.",
+      "url": "https://www.loc.gov/item/today-in-history/november-29/"
     },
     {
       "block": "tiny_fact",
-      "name": "Smithsonian Ocean",
-      "descriptor": "Explanation of cephalopod circulation and copper-based blue blood",
-      "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
+      "descriptor": "Educational animal-fact page describing Gila monster feeding frequency and fat storage.",
+      "url": "https://nationalzoo.si.edu/education/animal-poetry-challenge"
     }
   ]
 }
