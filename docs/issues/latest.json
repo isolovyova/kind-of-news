@@ -1,28 +1,40 @@
 {
-  "issue_id": "2026-11-29",
-  "good_thing": "(Parkersburg, West Virginia): A Salvation Army call for delivery drivers on Thanksgiving brought about 20 extra volunteers within 15 minutes. Starting with roughly 50 volunteers, the team had completed more than 400 meal deliveries by 11 a.m. and expected to serve about 1,250 meals through deliveries, takeout, shelter meals, and nearby counties.",
+  "issue_id": "2026-11-30",
+  "good_thing": "(Roanoke, Virginia): A red-shouldered hawk that had been unable to fly after feeding on nearby free-ranging chickens was rehabilitated and released on November 27. After losing weight in care, it returned to the air at a public release at Hidden Valley High School.",
   "current_header": "on_this_day",
-  "current_or_history": "On November 29, 1832, Amos Bronson Alcott wrote to his mother to celebrate the birth of his second daughter, Louisa May Alcott, who arrived on his own birthday. He kept journals of his daughters’ growth, and before Louisa turned two he noted her unusual energy, will, and practical talent.",
-  "tiny_fact": "Gila monsters can store enough fat in their tails and bodies that they need to eat only about three or four times a year.",
-  "thought": "You do not have to finish every thought today; some can wait quietly for tomorrow.",
+  "current_or_history": "On November 30, 1954, Ann Hodges was napping at home in Sylacauga, Alabama, when a roughly 3.9-kilogram meteorite came through her roof, bounced off a radio and struck her. It left her badly bruised, and a later ownership dispute ended with Hodges keeping the meteorite.",
+  "tiny_fact": "Sea otters have loose folds of skin beneath their forearms that work as storage pockets, letting them tuck away prey while keeping their paws free to forage.",
+  "thought": "You do not have to solve the whole week today; one small useful thing is enough.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "West Virginia Press Association / The Parkersburg News and Sentinel",
-      "descriptor": "Report on Thanksgiving meal volunteers and deliveries in the Mid-Ohio Valley, published November 27, 2026.",
-      "url": "https://wvpress.org/breaking-news/volunteers-share-thanksgiving-meals-across-mid-ohio-valley/"
+      "name": "Southwest Virginia Wildlife Center of Roanoke",
+      "descriptor": "Official event archive documenting the November 27, 2026 release of the red-shouldered hawk.",
+      "url": "https://swvawildlifecenter.org/events/"
+    },
+    {
+      "block": "good_thing",
+      "name": "UPI",
+      "descriptor": "Reporting on the hawk’s admission and rehabilitation after it was found unable to fly.",
+      "url": "https://www.upi.com/Odd_News/2026/11/02/red-shouldered-hawk-too-fat-to-fly/8221793653698/"
     },
     {
       "block": "current_or_history",
-      "name": "Library of Congress",
-      "descriptor": "Today in History entry documenting Louisa May Alcott’s November 29, 1832 birth and her father’s letter and journals.",
-      "url": "https://www.loc.gov/item/today-in-history/november-29/"
+      "name": "NASA Technical Reports Server",
+      "descriptor": "Documentation of the November 30, 1954 Sylacauga meteorite strike and Ann Hodges’s injury.",
+      "url": "https://ntrs.nasa.gov/api/citations/20180002057/downloads/20180002057.pdf"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Smithsonian Magazine",
+      "descriptor": "Account of Ann Hodges and the meteorite ownership dispute.",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/1954-extraterrestrial-bruiser-shocked-alabama-woman-180973646/"
     },
     {
       "block": "tiny_fact",
-      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
-      "descriptor": "Educational animal-fact page describing Gila monster feeding frequency and fat storage.",
-      "url": "https://nationalzoo.si.edu/education/animal-poetry-challenge"
+      "name": "Monterey Bay Aquarium",
+      "descriptor": "Species guide describing sea otters’ underarm skin pockets and their use while foraging.",
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter"
     }
   ]
 }

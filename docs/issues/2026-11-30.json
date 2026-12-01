@@ -1,0 +1,40 @@
+{
+  "issue_id": "2026-11-30",
+  "good_thing": "(Roanoke, Virginia): A red-shouldered hawk that had been unable to fly after feeding on nearby free-ranging chickens was rehabilitated and released on November 27. After losing weight in care, it returned to the air at a public release at Hidden Valley High School.",
+  "current_header": "on_this_day",
+  "current_or_history": "On November 30, 1954, Ann Hodges was napping at home in Sylacauga, Alabama, when a roughly 3.9-kilogram meteorite came through her roof, bounced off a radio and struck her. It left her badly bruised, and a later ownership dispute ended with Hodges keeping the meteorite.",
+  "tiny_fact": "Sea otters have loose folds of skin beneath their forearms that work as storage pockets, letting them tuck away prey while keeping their paws free to forage.",
+  "thought": "You do not have to solve the whole week today; one small useful thing is enough.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "Southwest Virginia Wildlife Center of Roanoke",
+      "descriptor": "Official event archive documenting the November 27, 2026 release of the red-shouldered hawk.",
+      "url": "https://swvawildlifecenter.org/events/"
+    },
+    {
+      "block": "good_thing",
+      "name": "UPI",
+      "descriptor": "Reporting on the hawk’s admission and rehabilitation after it was found unable to fly.",
+      "url": "https://www.upi.com/Odd_News/2026/11/02/red-shouldered-hawk-too-fat-to-fly/8221793653698/"
+    },
+    {
+      "block": "current_or_history",
+      "name": "NASA Technical Reports Server",
+      "descriptor": "Documentation of the November 30, 1954 Sylacauga meteorite strike and Ann Hodges’s injury.",
+      "url": "https://ntrs.nasa.gov/api/citations/20180002057/downloads/20180002057.pdf"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Smithsonian Magazine",
+      "descriptor": "Account of Ann Hodges and the meteorite ownership dispute.",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/1954-extraterrestrial-bruiser-shocked-alabama-woman-180973646/"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Monterey Bay Aquarium",
+      "descriptor": "Species guide describing sea otters’ underarm skin pockets and their use while foraging.",
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter"
+    }
+  ]
+}
