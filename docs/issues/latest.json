@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-12-02",
-  "good_thing": "(Meluri, Nagaland, India): Local residents who spotted a critically endangered Chinese pangolin near their homes alerted forest officials rather than disturbing it. After a health check found the animal uninjured and fit for the wild, the Meluri Forest Range and community members released it into suitable forest habitat.",
+  "issue_id": "2026-12-03",
+  "good_thing": "(New Hope, Minnesota): A resident spotted a doe trapped in muddy water at Dorothy Mary Park as the pond began to freeze. West Metro Fire-Rescue firefighters, wearing ice-rescue suits, freed her from the muck and took her to wildlife rehabilitation, where she had begun to perk up.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 2, 1942, Enrico Fermi and colleagues at the University of Chicago achieved the first controlled, self-sustaining nuclear chain reaction. Chicago Pile-1 ran for 28 minutes before the control rod was reinserted, and Arthur Compton relayed the news by telephone: “the Italian navigator has just landed in the New World.”",
-  "tiny_fact": "An octopus has three hearts: two pump blood through its gills, while the third sends oxygen-rich blood around the rest of its body.",
-  "thought": "You do not have to solve the whole forest to help one creature find its way home.",
+  "current_or_history": "On December 3, 1967, a Cape Town surgical team led by Christiaan Barnard transplanted a human heart into Louis Washkansky, a grocer dying of heart disease, at Groote Schuur Hospital. It was the first adult human heart transplant, an early step toward a procedure that later became standard medical practice.",
+  "tiny_fact": "Bare-nosed wombats, also called common wombats, leave distinctive cube-shaped droppings. They are also among the world’s largest burrowing animals.",
+  "thought": "You do not have to solve the whole week today; one kind next step is enough.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "Wildlife Trust of India",
-      "descriptor": "Primary report on the community rescue, veterinary assessment, and release of a Chinese pangolin in Meluri.",
-      "url": "https://www.wti.org.in/news/pochury-naga-community-safely-releases-chinese-pangolin-back-into-the-forest/"
+      "name": "CCX Media",
+      "descriptor": "Local report on the New Hope deer rescue and transfer to wildlife rehabilitation.",
+      "url": "https://ccxmedia.org/news/first-responders-rescue-deer-from-icy-new-hope-pond/"
     },
     {
       "block": "current_or_history",
-      "name": "University of Chicago Library",
-      "descriptor": "Archival account of the December 2, 1942 Chicago Pile-1 experiment, including its 28-minute run and coded telephone message.",
-      "url": "https://www.lib.uchicago.edu/collex/exhibits/scrcscienceandconscience/chain-reaction/"
+      "name": "Stanford Medicine",
+      "descriptor": "Medical-history account of the 1967 Cape Town heart transplant.",
+      "url": "https://med.stanford.edu/news/all-news/2018/01/50-years-ago-stanford-heart-doctors-made-history.html"
     },
     {
       "block": "tiny_fact",
-      "name": "Smithsonian Magazine",
-      "descriptor": "Explainer on octopus circulation and the distinct jobs of its three hearts.",
-      "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+      "name": "Australian Museum",
+      "descriptor": "Species profile of the bare-nosed wombat and its cube-shaped droppings.",
+      "url": "https://australian.museum/learn/animals/mammals/bare-nosed-wombat/"
     }
   ]
 }
