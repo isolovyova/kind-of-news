@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-12-03",
-  "good_thing": "(New Hope, Minnesota): A resident spotted a doe trapped in muddy water at Dorothy Mary Park as the pond began to freeze. West Metro Fire-Rescue firefighters, wearing ice-rescue suits, freed her from the muck and took her to wildlife rehabilitation, where she had begun to perk up.",
+  "issue_id": "2026-12-04",
+  "good_thing": "(Waitutu Forest, New Zealand): After two decades of predator control, South Island kākā appear to be making a strong return. In an October survey, researchers caught, sexed and banded 66 birds; one-third were juveniles, and the female-to-male ratio had improved from 1:6 in 2006 to 1:1.5. More surviving females may mean more birds nesting in the forest.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 3, 1967, a Cape Town surgical team led by Christiaan Barnard transplanted a human heart into Louis Washkansky, a grocer dying of heart disease, at Groote Schuur Hospital. It was the first adult human heart transplant, an early step toward a procedure that later became standard medical practice.",
-  "tiny_fact": "Bare-nosed wombats, also called common wombats, leave distinctive cube-shaped droppings. They are also among the world’s largest burrowing animals.",
-  "thought": "You do not have to solve the whole week today; one kind next step is enough.",
+  "current_or_history": "On December 4, 1956, an unplanned Sun Records session in Memphis brought Elvis Presley, Jerry Lee Lewis, Carl Perkins and Johnny Cash together. The afternoon became known as the Million Dollar Quartet, and its tapes were not released until 1981.",
+  "tiny_fact": "Cephalopods have three hearts: two send oxygen-depleted blood to the gills, while one pumps oxygenated blood around the body. Their blood is blue because it uses copper-containing hemocyanin rather than iron-containing hemoglobin.",
+  "thought": "A quiet improvement is still an improvement, even when it takes years to notice.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "CCX Media",
-      "descriptor": "Local report on the New Hope deer rescue and transfer to wildlife rehabilitation.",
-      "url": "https://ccxmedia.org/news/first-responders-rescue-deer-from-icy-new-hope-pond/"
+      "name": "New Zealand Department of Conservation",
+      "descriptor": "December 4, 2026 release on the Waitutu Forest kākā survey and recovery.",
+      "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-mums-fuel-remarkable-kaka-comeback/"
     },
     {
       "block": "current_or_history",
-      "name": "Stanford Medicine",
-      "descriptor": "Medical-history account of the 1967 Cape Town heart transplant.",
-      "url": "https://med.stanford.edu/news/all-news/2018/01/50-years-ago-stanford-heart-doctors-made-history.html"
+      "name": "National Endowment for the Humanities",
+      "descriptor": "History of Sun Records, including the December 4, 1956 Million Dollar Quartet session.",
+      "url": "https://www.neh.gov/humanities/2016/januaryfebruary/statement/the-birth-rock-%E2%80%98n%E2%80%99-roll-found-sam-phillips%E2%80%99s-sun-records"
     },
     {
       "block": "tiny_fact",
-      "name": "Australian Museum",
-      "descriptor": "Species profile of the bare-nosed wombat and its cube-shaped droppings.",
-      "url": "https://australian.museum/learn/animals/mammals/bare-nosed-wombat/"
+      "name": "Smithsonian Ocean",
+      "descriptor": "Smithsonian-reviewed explainer on cephalopod circulation and blue blood.",
+      "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
     }
   ]
 }
