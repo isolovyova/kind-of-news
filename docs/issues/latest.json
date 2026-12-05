@@ -1,28 +1,40 @@
 {
-  "issue_id": "2026-12-04",
-  "good_thing": "(Waitutu Forest, New Zealand): After two decades of predator control, South Island kākā appear to be making a strong return. In an October survey, researchers caught, sexed and banded 66 birds; one-third were juveniles, and the female-to-male ratio had improved from 1:6 in 2006 to 1:1.5. More surviving females may mean more birds nesting in the forest.",
+  "issue_id": "2026-12-05",
+  "good_thing": "(Agoura Hills, California): The Wallis Annenberg Wildlife Crossing opened to animals on December 2, spanning 10 lanes of U.S. 101 at Liberty Canyon. The crossing reconnects habitat divided by the freeway, and remote cameras had already recorded coyotes using it before the official opening. National Park Service biologists are installing cameras to follow how wildlife uses it over time.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 4, 1956, an unplanned Sun Records session in Memphis brought Elvis Presley, Jerry Lee Lewis, Carl Perkins and Johnny Cash together. The afternoon became known as the Million Dollar Quartet, and its tapes were not released until 1981.",
-  "tiny_fact": "Cephalopods have three hearts: two send oxygen-depleted blood to the gills, while one pumps oxygenated blood around the body. Their blood is blue because it uses copper-containing hemocyanin rather than iron-containing hemoglobin.",
-  "thought": "A quiet improvement is still an improvement, even when it takes years to notice.",
+  "current_or_history": "On December 5, 1776, five College of William & Mary students held Phi Beta Kappa’s first meeting in the Apollo Room of Williamsburg’s Raleigh Tavern. Its first president, John Heath, wanted a serious-minded student society where members could debate freely.",
+  "tiny_fact": "A red octopus has three hearts: one pumps blood around its body, while the other two pump blood through its gills.",
+  "thought": "You do not have to solve the whole week today; one kind next step is plenty.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "New Zealand Department of Conservation",
-      "descriptor": "December 4, 2026 release on the Waitutu Forest kākā survey and recovery.",
-      "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-mums-fuel-remarkable-kaka-comeback/"
+      "name": "National Park Service",
+      "descriptor": "Scientific monitoring plan for the crossing and its purpose of reconnecting wildlife populations separated by Highway 101.",
+      "url": "https://home.nps.gov/samo/learn/news/national-park-service-to-begin-scientific-monitoring-at-wallis-annenberg-wildlife-crossing.htm"
+    },
+    {
+      "block": "good_thing",
+      "name": "Associated Press",
+      "descriptor": "December 2, 2026 report on the opening and early signs that animals were using the crossing.",
+      "url": "https://apnews.com/article/7a71e9abf222685731503d702c48067d"
     },
     {
       "block": "current_or_history",
-      "name": "National Endowment for the Humanities",
-      "descriptor": "History of Sun Records, including the December 4, 1956 Million Dollar Quartet session.",
-      "url": "https://www.neh.gov/humanities/2016/januaryfebruary/statement/the-birth-rock-%E2%80%98n%E2%80%99-roll-found-sam-phillips%E2%80%99s-sun-records"
+      "name": "Phi Beta Kappa",
+      "descriptor": "Official history of the society, including the first meeting’s date, place, founders, and John Heath’s aim.",
+      "url": "https://www.pbk.org/about/history"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Library of Congress",
+      "descriptor": "December 5 historical entry confirming that five William & Mary students founded Phi Beta Kappa on this date.",
+      "url": "https://www.loc.gov/item/today-in-history/december-05"
     },
     {
       "block": "tiny_fact",
-      "name": "Smithsonian Ocean",
-      "descriptor": "Smithsonian-reviewed explainer on cephalopod circulation and blue blood.",
-      "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+      "name": "Monterey Bay Aquarium",
+      "descriptor": "Species profile explaining the separate jobs of a red octopus’s three hearts.",
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/red-octopus"
     }
   ]
 }
