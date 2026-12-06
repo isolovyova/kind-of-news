@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-06",
+  "good_thing": "(Agoura Hills, California): The Wallis Annenberg Wildlife Crossing officially opened on December 2 above ten lanes of U.S. 101. Animals had already begun using the vegetated bridge before the ceremony, reconnecting habitat for mountain lions and other wildlife while helping keep them out of freeway traffic.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 6, 1884, at 2:17 p.m., workers set the Washington Monument’s capstone and aluminum point, completing 36 years of construction. Its small pyramid apex was 8.9 inches tall and made from 100 ounces of solid aluminum, then a precious, difficult-to-refine metal.",
+  "tiny_fact": "An octopus has three hearts: two pump blood to the gills, while the third circulates oxygenated blood through the rest of its body.",
+  "thought": "You do not have to make every day impressive for it to count.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "Associated Press",
+      "descriptor": "Report on the December 2 opening and early animal use of the crossing.",
+      "url": "https://apnews.com/article/7a71e9abf222685731503d702c48067d"
+    },
+    {
+      "block": "current_or_history",
+      "name": "National Park Service",
+      "descriptor": "Washington Monument history explaining the December 6, 1884 capstone placement and aluminum apex.",
+      "url": "https://home.nps.gov/articles/000/wamocap.htm"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "NOAA Ocean Service",
+      "descriptor": "Explanation of octopus circulation and its three hearts.",
+      "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html"
+    }
+  ]
+}
