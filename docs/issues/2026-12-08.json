@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-08",
+  "good_thing": "(Cape Cod, Massachusetts): IFAW reported that pilot whales rescued from separate strandings in Truro and Dennis reunited in Cape Cod Bay. Satellite tags showed the surviving animals still traveling together north of Provincetown the following morning.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 8, 1927, Charles Lindbergh received the Smithsonian’s Langley Medal for Aerodromics, honoring his nonstop May flight from New York to Paris. The medal had been awarded in June, but its formal presentation waited until the Board of Regents’ December meeting.",
+  "tiny_fact": "A day on Venus lasts longer than its year: it takes 243 Earth days to rotate once and 225 Earth days to orbit the Sun. Because Venus rotates backward, the Sun would rise in the west there.",
+  "thought": "Some good things are simply a chance to keep traveling together.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "International Fund for Animal Welfare",
+      "descriptor": "December 6, 2026 press release describing the Cape Cod pilot-whale rescue and satellite-tracked reunion.",
+      "url": "https://d2mlnkprj9wd81.cloudfront.net/press-releases/pilot-whale-stranding-cape-cod-december"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Smithsonian Institution Archives",
+      "descriptor": "Archival record for the December 8, 1927 presentation of the Langley Medal to Charles Lindbergh.",
+      "url": "https://siarchives.si.edu/collections/siris_sic_700"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "NASA Science",
+      "descriptor": "NASA’s Venus fact page with its rotation, orbital-period, and sunrise-direction details.",
+      "url": "https://science.nasa.gov/venus/venus-facts/?hl=tr-TR"
+    }
+  ]
+}
