@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-12-06",
-  "good_thing": "(Agoura Hills, California): The Wallis Annenberg Wildlife Crossing officially opened on December 2 above ten lanes of U.S. 101. Animals had already begun using the vegetated bridge before the ceremony, reconnecting habitat for mountain lions and other wildlife while helping keep them out of freeway traffic.",
+  "issue_id": "2026-12-07",
+  "good_thing": "(Prince Mohammed bin Salman Royal Reserve, Saudi Arabia): On December 6, the National Center for Wildlife and the reserve authority released 1,036 native animals, including Arabian sand gazelles, red-necked ostriches, caracals and chukar partridges. One female caracal was the first born through a breeding program that began in 2022, then released into the wild.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 6, 1884, at 2:17 p.m., workers set the Washington Monument’s capstone and aluminum point, completing 36 years of construction. Its small pyramid apex was 8.9 inches tall and made from 100 ounces of solid aluminum, then a precious, difficult-to-refine metal.",
-  "tiny_fact": "An octopus has three hearts: two pump blood to the gills, while the third circulates oxygenated blood through the rest of its body.",
-  "thought": "You do not have to make every day impressive for it to count.",
+  "current_or_history": "On December 7, 1941, Army Private John R. Rion’s envelope was postmarked at Honolulu’s post office at 8 a.m., as the attack on nearby Pearl Harbor began. A barber by trade, Rion had sent a Hawaii photograph to his business partner in Perry, Iowa; the surviving envelope records an ordinary errand at an extraordinary moment.",
+  "tiny_fact": "A platypus bill has electroreceptors that detect tiny electrical currents from its prey’s muscle contractions. Underwater, its nostrils close, and it stores food in cheek pouches before surfacing to chew with bits of gravel.",
+  "thought": "Small acts of care can take their time and still arrive somewhere real.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "Associated Press",
-      "descriptor": "Report on the December 2 opening and early animal use of the crossing.",
-      "url": "https://apnews.com/article/7a71e9abf222685731503d702c48067d"
+      "name": "Saudi Press Agency",
+      "descriptor": "Official December 6 report on the release of 1,036 native animals, including the first female caracal born through the program.",
+      "url": "https://www.spa.gov.sa/en/N2744423"
     },
     {
       "block": "current_or_history",
-      "name": "National Park Service",
-      "descriptor": "Washington Monument history explaining the December 6, 1884 capstone placement and aluminum apex.",
-      "url": "https://home.nps.gov/articles/000/wamocap.htm"
+      "name": "Smithsonian National Postal Museum",
+      "descriptor": "Artifact history of Private John R. Rion’s Honolulu envelope postmarked at 8 a.m. on December 7, 1941.",
+      "url": "https://postalmuseum.si.edu/exhibition/delivering-hope-exhibition-highlights/envelope-postmarked-%E2%80%9Chonolulu-december-7-1941%E2%80%9D"
     },
     {
       "block": "tiny_fact",
       "name": "NOAA Ocean Service",
-      "descriptor": "Explanation of octopus circulation and its three hearts.",
-      "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html"
+      "descriptor": "Explanation of platypus electroreception, sealed nostrils, cheek pouches, and gravel-assisted chewing.",
+      "url": "https://oceanservice.noaa.gov/facts/platypus.html"
     }
   ]
 }

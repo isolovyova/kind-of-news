@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-07",
+  "good_thing": "(Prince Mohammed bin Salman Royal Reserve, Saudi Arabia): On December 6, the National Center for Wildlife and the reserve authority released 1,036 native animals, including Arabian sand gazelles, red-necked ostriches, caracals and chukar partridges. One female caracal was the first born through a breeding program that began in 2022, then released into the wild.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 7, 1941, Army Private John R. Rion’s envelope was postmarked at Honolulu’s post office at 8 a.m., as the attack on nearby Pearl Harbor began. A barber by trade, Rion had sent a Hawaii photograph to his business partner in Perry, Iowa; the surviving envelope records an ordinary errand at an extraordinary moment.",
+  "tiny_fact": "A platypus bill has electroreceptors that detect tiny electrical currents from its prey’s muscle contractions. Underwater, its nostrils close, and it stores food in cheek pouches before surfacing to chew with bits of gravel.",
+  "thought": "Small acts of care can take their time and still arrive somewhere real.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "Saudi Press Agency",
+      "descriptor": "Official December 6 report on the release of 1,036 native animals, including the first female caracal born through the program.",
+      "url": "https://www.spa.gov.sa/en/N2744423"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Smithsonian National Postal Museum",
+      "descriptor": "Artifact history of Private John R. Rion’s Honolulu envelope postmarked at 8 a.m. on December 7, 1941.",
+      "url": "https://postalmuseum.si.edu/exhibition/delivering-hope-exhibition-highlights/envelope-postmarked-%E2%80%9Chonolulu-december-7-1941%E2%80%9D"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "NOAA Ocean Service",
+      "descriptor": "Explanation of platypus electroreception, sealed nostrils, cheek pouches, and gravel-assisted chewing.",
+      "url": "https://oceanservice.noaa.gov/facts/platypus.html"
+    }
+  ]
+}
