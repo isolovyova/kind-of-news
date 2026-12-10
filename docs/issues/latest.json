@@ -1,28 +1,34 @@
 {
-  "issue_id": "2026-12-08",
-  "good_thing": "(Cape Cod, Massachusetts): IFAW reported that pilot whales rescued from separate strandings in Truro and Dennis reunited in Cape Cod Bay. Satellite tags showed the surviving animals still traveling together north of Provincetown the following morning.",
+  "issue_id": "2026-12-09",
+  "good_thing": "(Wales): Otters are turning up across Wales again. A survey published December 6 found signs of otters at 93% of more than 1,000 sites checked from 2024 to 2026, up from 20% in the first national survey in 1977–78. Every major river catchment surveyed showed signs of them, a recovery measured in tracks and other evidence rather than individual animals.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 8, 1927, Charles Lindbergh received the Smithsonian’s Langley Medal for Aerodromics, honoring his nonstop May flight from New York to Paris. The medal had been awarded in June, but its formal presentation waited until the Board of Regents’ December meeting.",
-  "tiny_fact": "A day on Venus lasts longer than its year: it takes 243 Earth days to rotate once and 225 Earth days to orbit the Sun. Because Venus rotates backward, the Sun would rise in the west there.",
-  "thought": "Some good things are simply a chance to keep traveling together.",
+  "current_or_history": "On December 9, 1968, Douglas Engelbart gave a 90-minute live demonstration of his NLS computer system in San Francisco. He worked with a mouse while collaborators in Menlo Park joined by telephone and video, offering an early, remarkably human glimpse of shared screen-based computing.",
+  "tiny_fact": "Bare-nosed wombats produce roughly cube-shaped feces. A peer-reviewed study found that the corners form in the final 17% of the intestine, where differences in tissue thickness and stiffness shape the material during contractions.",
+  "thought": "You do not have to make every ordinary day prove its worth.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "International Fund for Animal Welfare",
-      "descriptor": "December 6, 2026 press release describing the Cape Cod pilot-whale rescue and satellite-tracked reunion.",
-      "url": "https://d2mlnkprj9wd81.cloudfront.net/press-releases/pilot-whale-stranding-cape-cod-december"
+      "name": "Cardiff University",
+      "descriptor": "Report on the 2024–26 Otter Survey of Wales and its long-term comparison.",
+      "url": "https://www.cardiff.ac.uk/news/view/3125653-otterly-remarkable-comeback-in-wales"
+    },
+    {
+      "block": "good_thing",
+      "name": "Natural Resources Wales",
+      "descriptor": "Primary conservation-agency announcement for the survey.",
+      "url": "https://www.naturalresourceswales.gov.uk/about-us/news-and-blogs/news/otterly-remarkable-50-years-of-surveys-chart-the-extraordinary-comeback-of-otters-in-wales/?lang=en"
     },
     {
       "block": "current_or_history",
-      "name": "Smithsonian Institution Archives",
-      "descriptor": "Archival record for the December 8, 1927 presentation of the Langley Medal to Charles Lindbergh.",
-      "url": "https://siarchives.si.edu/collections/siris_sic_700"
+      "name": "Smithsonian’s Lemelson Center",
+      "descriptor": "Historical account of Engelbart’s December 9, 1968 demonstration, including its 90-minute format and live production.",
+      "url": "https://invention.si.edu/invention-stories/mother-all-demos"
     },
     {
       "block": "tiny_fact",
-      "name": "NASA Science",
-      "descriptor": "NASA’s Venus fact page with its rotation, orbital-period, and sunrise-direction details.",
-      "url": "https://science.nasa.gov/venus/venus-facts/?hl=tr-TR"
+      "name": "Soft Matter, Royal Society of Chemistry",
+      "descriptor": "Peer-reviewed study of the physical mechanism behind wombat feces with corners.",
+      "url": "https://doi.org/10.1039/d0sm01230k"
     }
   ]
 }
