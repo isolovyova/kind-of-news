@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-10",
+  "good_thing": "(Middletown, Rhode Island): Potter League for Animals has welcomed four dogs rescued from the streets of Kabul after a journey of more than 6,700 miles. Linus, Tope, Diesel and Zeus are now in Rhode Island and are expected to join local families.",
+  "current_header": "on_this_day",
+  "current_or_history": "Ada Lovelace was born in London on December 10, 1815. In 1843, her notes on Charles Babbage’s Analytical Engine included a method for calculating Bernoulli numbers.",
+  "tiny_fact": "A giant anteater’s tongue can be about two feet long and flick in and out up to 150 times a minute. Sticky saliva helps it gather ants and termites.",
+  "thought": "You do not have to make the whole day beautiful; one gentle corner is enough.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "Potter League for Animals",
+      "descriptor": "Receiving rescue’s December 9 report on four Kabul rescue dogs arriving in Rhode Island",
+      "url": "https://potterleague.org/media/press/"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Computer History Museum",
+      "descriptor": "December 10 historical entry on Ada Lovelace’s birth and her work on the Analytical Engine",
+      "url": "https://www.computerhistory.org/tdih/december/10/"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
+      "descriptor": "Species fact sheet for giant anteaters",
+      "url": "https://www.nationalzoo.si.edu/animals/giant-anteater"
+    }
+  ]
+}

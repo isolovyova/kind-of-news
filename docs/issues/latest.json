@@ -1,34 +1,28 @@
 {
-  "issue_id": "2026-12-09",
-  "good_thing": "(Wales): Otters are turning up across Wales again. A survey published December 6 found signs of otters at 93% of more than 1,000 sites checked from 2024 to 2026, up from 20% in the first national survey in 1977–78. Every major river catchment surveyed showed signs of them, a recovery measured in tracks and other evidence rather than individual animals.",
+  "issue_id": "2026-12-10",
+  "good_thing": "(Middletown, Rhode Island): Potter League for Animals has welcomed four dogs rescued from the streets of Kabul after a journey of more than 6,700 miles. Linus, Tope, Diesel and Zeus are now in Rhode Island and are expected to join local families.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 9, 1968, Douglas Engelbart gave a 90-minute live demonstration of his NLS computer system in San Francisco. He worked with a mouse while collaborators in Menlo Park joined by telephone and video, offering an early, remarkably human glimpse of shared screen-based computing.",
-  "tiny_fact": "Bare-nosed wombats produce roughly cube-shaped feces. A peer-reviewed study found that the corners form in the final 17% of the intestine, where differences in tissue thickness and stiffness shape the material during contractions.",
-  "thought": "You do not have to make every ordinary day prove its worth.",
+  "current_or_history": "Ada Lovelace was born in London on December 10, 1815. In 1843, her notes on Charles Babbage’s Analytical Engine included a method for calculating Bernoulli numbers.",
+  "tiny_fact": "A giant anteater’s tongue can be about two feet long and flick in and out up to 150 times a minute. Sticky saliva helps it gather ants and termites.",
+  "thought": "You do not have to make the whole day beautiful; one gentle corner is enough.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "Cardiff University",
-      "descriptor": "Report on the 2024–26 Otter Survey of Wales and its long-term comparison.",
-      "url": "https://www.cardiff.ac.uk/news/view/3125653-otterly-remarkable-comeback-in-wales"
-    },
-    {
-      "block": "good_thing",
-      "name": "Natural Resources Wales",
-      "descriptor": "Primary conservation-agency announcement for the survey.",
-      "url": "https://www.naturalresourceswales.gov.uk/about-us/news-and-blogs/news/otterly-remarkable-50-years-of-surveys-chart-the-extraordinary-comeback-of-otters-in-wales/?lang=en"
+      "name": "Potter League for Animals",
+      "descriptor": "Receiving rescue’s December 9 report on four Kabul rescue dogs arriving in Rhode Island",
+      "url": "https://potterleague.org/media/press/"
     },
     {
       "block": "current_or_history",
-      "name": "Smithsonian’s Lemelson Center",
-      "descriptor": "Historical account of Engelbart’s December 9, 1968 demonstration, including its 90-minute format and live production.",
-      "url": "https://invention.si.edu/invention-stories/mother-all-demos"
+      "name": "Computer History Museum",
+      "descriptor": "December 10 historical entry on Ada Lovelace’s birth and her work on the Analytical Engine",
+      "url": "https://www.computerhistory.org/tdih/december/10/"
     },
     {
       "block": "tiny_fact",
-      "name": "Soft Matter, Royal Society of Chemistry",
-      "descriptor": "Peer-reviewed study of the physical mechanism behind wombat feces with corners.",
-      "url": "https://doi.org/10.1039/d0sm01230k"
+      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
+      "descriptor": "Species fact sheet for giant anteaters",
+      "url": "https://www.nationalzoo.si.edu/animals/giant-anteater"
     }
   ]
 }
