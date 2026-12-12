@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-12-10",
-  "good_thing": "(Middletown, Rhode Island): Potter League for Animals has welcomed four dogs rescued from the streets of Kabul after a journey of more than 6,700 miles. Linus, Tope, Diesel and Zeus are now in Rhode Island and are expected to join local families.",
+  "issue_id": "2026-12-11",
+  "good_thing": "(Midway Atoll National Wildlife Refuge, Hawaii): Wisdom, the world’s oldest known banded wild bird, has returned for nesting season. The Laysan albatross, at least 75 years old, has been seen preening, dancing, and helping build a nest cup with a potential new mate.",
   "current_header": "on_this_day",
-  "current_or_history": "Ada Lovelace was born in London on December 10, 1815. In 1843, her notes on Charles Babbage’s Analytical Engine included a method for calculating Bernoulli numbers.",
-  "tiny_fact": "A giant anteater’s tongue can be about two feet long and flick in and out up to 150 times a minute. Sticky saliva helps it gather ants and termites.",
-  "thought": "You do not have to make the whole day beautiful; one gentle corner is enough.",
+  "current_or_history": "On December 11, 1913, Florence art dealer Alfredo Geri and Uffizi director Giovanni Poggi met Vincenzo Peruggia at the Hotel Tripoli, where he showed them the Mona Lisa he had stolen from the Louvre more than two years earlier. The painting was displayed at the Uffizi a few days later before returning to France.",
+  "tiny_fact": "Bare-nosed wombats make cube-shaped feces. A 2021 study found that the corners form in the final 17% of the intestine, where sections of the intestinal wall differ in thickness and stiffness.",
+  "thought": "A small return, a curious detail, and a little room to notice both can be enough for one day.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "Potter League for Animals",
-      "descriptor": "Receiving rescue’s December 9 report on four Kabul rescue dogs arriving in Rhode Island",
-      "url": "https://potterleague.org/media/press/"
+      "name": "U.S. Fish & Wildlife Service",
+      "descriptor": "December 11, 2026 announcement on Wisdom’s return to Midway Atoll for nesting season.",
+      "url": "https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge"
     },
     {
       "block": "current_or_history",
-      "name": "Computer History Museum",
-      "descriptor": "December 10 historical entry on Ada Lovelace’s birth and her work on the Analytical Engine",
-      "url": "https://www.computerhistory.org/tdih/december/10/"
+      "name": "State Archives of Florence",
+      "descriptor": "Official exhibition material documenting the December 11, 1913 Hotel Tripoli meeting and the Mona Lisa’s recovery in Florence.",
+      "url": "https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/io-sono-e-mi-chiamo-peruggia-vincenzo/monna-lisa-in-italia"
     },
     {
       "block": "tiny_fact",
-      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
-      "descriptor": "Species fact sheet for giant anteaters",
-      "url": "https://www.nationalzoo.si.edu/animals/giant-anteater"
+      "name": "Soft Matter / Georgia Institute of Technology",
+      "descriptor": "Peer-reviewed study explaining how non-uniform intestinal stiffness forms wombat feces into cubes.",
+      "url": "https://hu.gatech.edu/wp-content/uploads/2021/01/Hu21-wombat.pdf"
     }
   ]
 }
