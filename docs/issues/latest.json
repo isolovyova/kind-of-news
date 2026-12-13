@@ -1,28 +1,40 @@
 {
-  "issue_id": "2026-12-11",
-  "good_thing": "(Midway Atoll National Wildlife Refuge, Hawaii): Wisdom, the world’s oldest known banded wild bird, has returned for nesting season. The Laysan albatross, at least 75 years old, has been seen preening, dancing, and helping build a nest cup with a potential new mate.",
+  "issue_id": "2026-12-12",
+  "good_thing": "(Bemidji, Minnesota): Four of Winnie’s nine Winnie-the-Pooh-named puppies had been adopted after Great River Rescue held a socialization event at a local gift store. The shelter’s director expected the rest of the litter to find homes for the holidays.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 11, 1913, Florence art dealer Alfredo Geri and Uffizi director Giovanni Poggi met Vincenzo Peruggia at the Hotel Tripoli, where he showed them the Mona Lisa he had stolen from the Louvre more than two years earlier. The painting was displayed at the Uffizi a few days later before returning to France.",
-  "tiny_fact": "Bare-nosed wombats make cube-shaped feces. A 2021 study found that the corners form in the final 17% of the intestine, where sections of the intestinal wall differ in thickness and stiffness.",
-  "thought": "A small return, a curious detail, and a little room to notice both can be enough for one day.",
+  "current_or_history": "On December 12, 1901, Guglielmo Marconi received a wireless Morse-code signal sent from Cornwall at Signal Hill in St. John’s, Newfoundland. A kite held up his antenna, and he listened for the three dots of the letter S: pip, pip, pip.",
+  "tiny_fact": "Binturongs, also called bearcats, smell a little like buttered popcorn. A study of 33 captive binturongs found a popcorn-associated compound in every animal sampled, likely responsible for the scent.",
+  "thought": "You do not have to finish every loose end before you are allowed to rest.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "U.S. Fish & Wildlife Service",
-      "descriptor": "December 11, 2026 announcement on Wisdom’s return to Midway Atoll for nesting season.",
-      "url": "https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge"
+      "name": "KAXE",
+      "descriptor": "Local public-radio report on Great River Rescue’s nine puppies; four were adopted as of the report’s Tuesday update.",
+      "url": "https://www.kaxe.org/local-news/2026-12-10/great-river-rescue-winnie-the-pooh-puppies-will-be-home-for-the-holidays"
     },
     {
       "block": "current_or_history",
-      "name": "State Archives of Florence",
-      "descriptor": "Official exhibition material documenting the December 11, 1913 Hotel Tripoli meeting and the Mona Lisa’s recovery in Florence.",
-      "url": "https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/io-sono-e-mi-chiamo-peruggia-vincenzo/monna-lisa-in-italia"
+      "name": "Parks Canada",
+      "descriptor": "Official Signal Hill history confirming the December 12, 1901 transatlantic wireless reception, kite antenna, and Cornwall transmission.",
+      "url": "https://www.parks.canada.ca/culture/designation/lieu-site/signal-hill"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Newfoundland and Labrador Heritage",
+      "descriptor": "Historical account providing the three-dot S signal and Marconi’s receiver detail.",
+      "url": "https://www.heritage.nf.ca/articles/society/marconi-guglielmo.php"
     },
     {
       "block": "tiny_fact",
-      "name": "Soft Matter / Georgia Institute of Technology",
-      "descriptor": "Peer-reviewed study explaining how non-uniform intestinal stiffness forms wombat feces into cubes.",
-      "url": "https://hu.gatech.edu/wp-content/uploads/2021/01/Hu21-wombat.pdf"
+      "name": "PubMed",
+      "descriptor": "Peer-reviewed study record describing 2-acetyl-1-pyrroline in binturong scent chemistry.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27056047/"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Duke University Department of Evolutionary Anthropology",
+      "descriptor": "University explanation of the study and its 33-binturong sample.",
+      "url": "https://evolutionaryanthropology.duke.edu/news/why-bearcats-smell-buttered-popcorn"
     }
   ]
 }
