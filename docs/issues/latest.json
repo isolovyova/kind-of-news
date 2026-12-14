@@ -1,40 +1,28 @@
 {
-  "issue_id": "2026-12-12",
-  "good_thing": "(Bemidji, Minnesota): Four of Winnie’s nine Winnie-the-Pooh-named puppies had been adopted after Great River Rescue held a socialization event at a local gift store. The shelter’s director expected the rest of the litter to find homes for the holidays.",
+  "issue_id": "2026-12-13",
+  "good_thing": "(Toms River, New Jersey): Marty, a 100-pound Bernese mountain dog, had been struggling in frigid water behind his family’s home for more than 10 minutes when Officer Charles Grainger went in after him. With Officers Kyle Lamar and Scott Fallano, Grainger got Marty out, and the pair later had a thank-you reunion.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 12, 1901, Guglielmo Marconi received a wireless Morse-code signal sent from Cornwall at Signal Hill in St. John’s, Newfoundland. A kite held up his antenna, and he listened for the three dots of the letter S: pip, pip, pip.",
-  "tiny_fact": "Binturongs, also called bearcats, smell a little like buttered popcorn. A study of 33 captive binturongs found a popcorn-associated compound in every animal sampled, likely responsible for the scent.",
-  "thought": "You do not have to finish every loose end before you are allowed to rest.",
+  "current_or_history": "On December 13, 1972, Eugene Cernan and Harrison Schmitt began Apollo 17’s third and final moonwalk at Taurus-Littrow. Before it ended shortly after midnight, they photographed the landscape and collected 66 kilograms of lunar rocks and soil.",
+  "tiny_fact": "Whales and dolphins can sleep with one half of their brain at a time, keeping the other half alert enough to swim, breathe, and watch their surroundings with one eye open.",
+  "thought": "You do not have to solve the whole week today; a small rescue will do.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "KAXE",
-      "descriptor": "Local public-radio report on Great River Rescue’s nine puppies; four were adopted as of the report’s Tuesday update.",
-      "url": "https://www.kaxe.org/local-news/2026-12-10/great-river-rescue-winnie-the-pooh-puppies-will-be-home-for-the-holidays"
+      "name": "News 12 New York",
+      "descriptor": "Local report based on Toms River PBA footage and police information about Marty’s rescue and reunion.",
+      "url": "https://newyork.news12.com/caught-on-camera-officer-saves-dog-from-drowning-in-toms-river"
     },
     {
       "block": "current_or_history",
-      "name": "Parks Canada",
-      "descriptor": "Official Signal Hill history confirming the December 12, 1901 transatlantic wireless reception, kite antenna, and Cornwall transmission.",
-      "url": "https://www.parks.canada.ca/culture/designation/lieu-site/signal-hill"
-    },
-    {
-      "block": "current_or_history",
-      "name": "Newfoundland and Labrador Heritage",
-      "descriptor": "Historical account providing the three-dot S signal and Marconi’s receiver detail.",
-      "url": "https://www.heritage.nf.ca/articles/society/marconi-guglielmo.php"
+      "name": "NASA, Astronautics and Aeronautics, 1972",
+      "descriptor": "NASA historical chronology recording Apollo 17’s final EVA.",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/04/1972.pdf#page=417"
     },
     {
       "block": "tiny_fact",
-      "name": "PubMed",
-      "descriptor": "Peer-reviewed study record describing 2-acetyl-1-pyrroline in binturong scent chemistry.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/27056047/"
-    },
-    {
-      "block": "tiny_fact",
-      "name": "Duke University Department of Evolutionary Anthropology",
-      "descriptor": "University explanation of the study and its 33-binturong sample.",
-      "url": "https://evolutionaryanthropology.duke.edu/news/why-bearcats-smell-buttered-popcorn"
+      "name": "NOAA Fisheries",
+      "descriptor": "Explanation of unihemispheric sleep in whales and dolphins.",
+      "url": "https://www.fisheries.noaa.gov/pacific-islands/endangered-species-conservation/question-week-dolphins-and-whales-high-seas"
     }
   ]
 }

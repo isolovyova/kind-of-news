@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-13",
+  "good_thing": "(Toms River, New Jersey): Marty, a 100-pound Bernese mountain dog, had been struggling in frigid water behind his family’s home for more than 10 minutes when Officer Charles Grainger went in after him. With Officers Kyle Lamar and Scott Fallano, Grainger got Marty out, and the pair later had a thank-you reunion.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 13, 1972, Eugene Cernan and Harrison Schmitt began Apollo 17’s third and final moonwalk at Taurus-Littrow. Before it ended shortly after midnight, they photographed the landscape and collected 66 kilograms of lunar rocks and soil.",
+  "tiny_fact": "Whales and dolphins can sleep with one half of their brain at a time, keeping the other half alert enough to swim, breathe, and watch their surroundings with one eye open.",
+  "thought": "You do not have to solve the whole week today; a small rescue will do.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "News 12 New York",
+      "descriptor": "Local report based on Toms River PBA footage and police information about Marty’s rescue and reunion.",
+      "url": "https://newyork.news12.com/caught-on-camera-officer-saves-dog-from-drowning-in-toms-river"
+    },
+    {
+      "block": "current_or_history",
+      "name": "NASA, Astronautics and Aeronautics, 1972",
+      "descriptor": "NASA historical chronology recording Apollo 17’s final EVA.",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/04/1972.pdf#page=417"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "NOAA Fisheries",
+      "descriptor": "Explanation of unihemispheric sleep in whales and dolphins.",
+      "url": "https://www.fisheries.noaa.gov/pacific-islands/endangered-species-conservation/question-week-dolphins-and-whales-high-seas"
+    }
+  ]
+}
