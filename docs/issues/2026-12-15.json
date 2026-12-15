@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-15",
+  "good_thing": "(Near Echuca, Victoria, Australia): Sixteen critically endangered, zoo-bred plains-wanderers were released into native grassland in mid-November. Most carry tracking devices, giving their recovery program a new group of small lives to follow.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 15, 1925, the NHL made its New York debut at the new Madison Square Garden. In a full-dress crowd of 17,000, the Montreal Canadiens beat the New York Americans 3–1, after Americans forward Shorty Green scored the first goal.",
+  "tiny_fact": "Bare-nosed wombats are the only known animals to produce cubic feces. The corners form in the final part of the intestine, where alternating tissue stiffness shapes the material during contractions, not at the wombat’s round anus.",
+  "thought": "A small return to the wild can be enough to make a day feel larger.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "ABC News",
+      "descriptor": "December 14, 2026 local report on the 16 plains-wanderers released near Echuca",
+      "url": "https://www.abc.net.au/news/2026-12-14/goulburn-murray-and-shepparton-local-news-briefing/107495398"
+    },
+    {
+      "block": "current_or_history",
+      "name": "NHL.com",
+      "descriptor": "League history entry on the first NHL game at Madison Square Garden, December 15, 1925",
+      "url": "https://www.nhl.com/news/this-date-in-nhl-history-december-15-284581616"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Soft Matter",
+      "descriptor": "Peer-reviewed research on how non-uniform intestinal stiffness forms wombat feces corners",
+      "url": "https://hu.gatech.edu/wp-content/uploads/2021/01/Hu21-wombat.pdf"
+    }
+  ]
+}
