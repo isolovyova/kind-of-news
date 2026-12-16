@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-16",
+  "good_thing": "(Cudahy, Wisconsin): A firefighter rappelled down a cliff near Warnimont Golf Course to reach two stranded people on Saturday. They were checked, secured in rescue harnesses and brought safely back up, with no injuries reported.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 16, 1901, Beatrix Potter had 250 copies of her privately printed The Tale of Peter Rabbit produced after publishers had turned it down. That same day, Frederick Warne offered to publish it commercially if she shortened the text and made the illustrations colour.",
+  "tiny_fact": "Bottlenose dolphins can recognise familiar individuals by taste: experiments found that they distinguished familiar urine samples and linked them with the dolphins’ signature whistles.",
+  "thought": "A small rescue, a stubborn manuscript, and one more reason to trust that attention matters.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "WISN 12 News",
+      "descriptor": "Local report citing the Cudahy Fire Department on the cliff rescue and the absence of injuries.",
+      "url": "https://www.wisn.com/article/cudahy-firefighter-rescues-two-people-stranded-on-cliff/74688897"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Victoria and Albert Museum",
+      "descriptor": "Museum account of the December 16, 1901 private printing and Warne’s publication offer.",
+      "url": "https://www.vam.ac.uk/articles/peter-rabbit-the-tale-of-the-tale"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Science Advances",
+      "descriptor": "Peer-reviewed study on cross-modal identity recognition by sound and taste in bottlenose dolphins.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9116882/"
+    }
+  ]
+}
