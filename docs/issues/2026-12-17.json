@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-17",
+  "good_thing": "At Mercury: BepiColombo’s two science orbiters, ESA’s Mercury Planetary Orbiter and JAXA’s Mio, separated on December 9 after travelling together since their 2018 launch. ESA says the pairing is the first mission to orbit Mercury with two spacecraft simultaneously.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 17, 1903, Orville Wright lifted the Wright Flyer from its rail at Kitty Hawk for a 12-second, 120-foot flight. John Daniels of the nearby lifesaving station took the famous photograph while Wilbur ran alongside the machine.",
+  "tiny_fact": "A day on Venus lasts 243 Earth days, longer than its 225-Earth-day year. Because Venus rotates backward, the Sun would rise in the west there.",
+  "thought": "You do not have to make every day remarkable for it to be yours.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "European Space Agency",
+      "descriptor": "Official report on BepiColombo’s separation and simultaneous two-spacecraft orbit of Mercury.",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury?rand=772185"
+    },
+    {
+      "block": "current_or_history",
+      "name": "National Park Service",
+      "descriptor": "Account of the Wright brothers’ December 17, 1903 flights and John Daniels’s photograph.",
+      "url": "https://home.nps.gov/wrbr/learn/historyculture/thefirstflight.htm?mod=article_inline"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "NASA Science",
+      "descriptor": "Venus facts, including its rotation and orbit periods.",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    }
+  ]
+}

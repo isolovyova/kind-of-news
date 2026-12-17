@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-12-16",
-  "good_thing": "(Cudahy, Wisconsin): A firefighter rappelled down a cliff near Warnimont Golf Course to reach two stranded people on Saturday. They were checked, secured in rescue harnesses and brought safely back up, with no injuries reported.",
+  "issue_id": "2026-12-17",
+  "good_thing": "At Mercury: BepiColombo’s two science orbiters, ESA’s Mercury Planetary Orbiter and JAXA’s Mio, separated on December 9 after travelling together since their 2018 launch. ESA says the pairing is the first mission to orbit Mercury with two spacecraft simultaneously.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 16, 1901, Beatrix Potter had 250 copies of her privately printed The Tale of Peter Rabbit produced after publishers had turned it down. That same day, Frederick Warne offered to publish it commercially if she shortened the text and made the illustrations colour.",
-  "tiny_fact": "Bottlenose dolphins can recognise familiar individuals by taste: experiments found that they distinguished familiar urine samples and linked them with the dolphins’ signature whistles.",
-  "thought": "A small rescue, a stubborn manuscript, and one more reason to trust that attention matters.",
+  "current_or_history": "On December 17, 1903, Orville Wright lifted the Wright Flyer from its rail at Kitty Hawk for a 12-second, 120-foot flight. John Daniels of the nearby lifesaving station took the famous photograph while Wilbur ran alongside the machine.",
+  "tiny_fact": "A day on Venus lasts 243 Earth days, longer than its 225-Earth-day year. Because Venus rotates backward, the Sun would rise in the west there.",
+  "thought": "You do not have to make every day remarkable for it to be yours.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "WISN 12 News",
-      "descriptor": "Local report citing the Cudahy Fire Department on the cliff rescue and the absence of injuries.",
-      "url": "https://www.wisn.com/article/cudahy-firefighter-rescues-two-people-stranded-on-cliff/74688897"
+      "name": "European Space Agency",
+      "descriptor": "Official report on BepiColombo’s separation and simultaneous two-spacecraft orbit of Mercury.",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury?rand=772185"
     },
     {
       "block": "current_or_history",
-      "name": "Victoria and Albert Museum",
-      "descriptor": "Museum account of the December 16, 1901 private printing and Warne’s publication offer.",
-      "url": "https://www.vam.ac.uk/articles/peter-rabbit-the-tale-of-the-tale"
+      "name": "National Park Service",
+      "descriptor": "Account of the Wright brothers’ December 17, 1903 flights and John Daniels’s photograph.",
+      "url": "https://home.nps.gov/wrbr/learn/historyculture/thefirstflight.htm?mod=article_inline"
     },
     {
       "block": "tiny_fact",
-      "name": "Science Advances",
-      "descriptor": "Peer-reviewed study on cross-modal identity recognition by sound and taste in bottlenose dolphins.",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9116882/"
+      "name": "NASA Science",
+      "descriptor": "Venus facts, including its rotation and orbit periods.",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
     }
   ]
 }
