@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-12-17",
-  "good_thing": "At Mercury: BepiColombo’s two science orbiters, ESA’s Mercury Planetary Orbiter and JAXA’s Mio, separated on December 9 after travelling together since their 2018 launch. ESA says the pairing is the first mission to orbit Mercury with two spacecraft simultaneously.",
+  "issue_id": "2026-12-18",
+  "good_thing": "(Truckee, California): Conservation groups and the U.S. Forest Service have announced the protection of 7,539 acres at Tahoe Martis Headwaters, between Truckee and North Lake Tahoe. The newly public land includes forests, meadows, and watershed, with plans for recreation and ecological restoration. It is the result of a local conservation effort spanning decades.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 17, 1903, Orville Wright lifted the Wright Flyer from its rail at Kitty Hawk for a 12-second, 120-foot flight. John Daniels of the nearby lifesaving station took the famous photograph while Wilbur ran alongside the machine.",
-  "tiny_fact": "A day on Venus lasts 243 Earth days, longer than its 225-Earth-day year. Because Venus rotates backward, the Sun would rise in the west there.",
-  "thought": "You do not have to make every day remarkable for it to be yours.",
+  "current_or_history": "On December 18, 1773, Philip Vickers Fithian recorded a winter day at Nomini Hall in Virginia: after breakfast, the group danced minuets and country dances until 2 p.m. They resumed after dinner, then played a game before supper by candlelight.",
+  "tiny_fact": "Octopuses have three hearts: two pump blood to the gills for oxygen, while the third circulates oxygenated blood through the rest of the body.",
+  "thought": "You do not have to make today remarkable for it to have been enough.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "European Space Agency",
-      "descriptor": "Official report on BepiColombo’s separation and simultaneous two-spacecraft orbit of Mercury.",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury?rand=772185"
+      "name": "Trust for Public Land",
+      "descriptor": "December 15, 2026 announcement of the 7,539-acre Tahoe Martis Headwaters acquisition for public recreation and ecological restoration.",
+      "url": "https://www.tpl.org/media-room/conservation-groups-and-u-s-forest-service-announce-protection-of-7539-acres-near-lake-tahoe?form=FUNXTAKHPKT"
     },
     {
       "block": "current_or_history",
-      "name": "National Park Service",
-      "descriptor": "Account of the Wright brothers’ December 17, 1903 flights and John Daniels’s photograph.",
-      "url": "https://home.nps.gov/wrbr/learn/historyculture/thefirstflight.htm?mod=article_inline"
+      "name": "Colonial Williamsburg Digital Library",
+      "descriptor": "Transcription and contextualization of Philip Vickers Fithian’s December 18, 1773 diary entry.",
+      "url": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR0043.xml"
     },
     {
       "block": "tiny_fact",
-      "name": "NASA Science",
-      "descriptor": "Venus facts, including its rotation and orbit periods.",
-      "url": "https://science.nasa.gov/venus/venus-facts/"
+      "name": "NOAA Ocean Service",
+      "descriptor": "Explanation of the three distinct roles of an octopus’s hearts.",
+      "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html"
     }
   ]
 }
