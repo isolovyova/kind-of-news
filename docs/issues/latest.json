@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-12-18",
-  "good_thing": "(Truckee, California): Conservation groups and the U.S. Forest Service have announced the protection of 7,539 acres at Tahoe Martis Headwaters, between Truckee and North Lake Tahoe. The newly public land includes forests, meadows, and watershed, with plans for recreation and ecological restoration. It is the result of a local conservation effort spanning decades.",
+  "issue_id": "2026-12-19",
+  "good_thing": "(Southfield, Michigan): After Michael Smith was hospitalized following a stroke, his family could not locate his van, with his Manchester terrier Buddy inside. Michael Clark set aside a day of delivery work to search after seeing their appeal, found the van at a hotel five days later, and Buddy was healthy enough to visit Smith in the hospital on December 16.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 18, 1773, Philip Vickers Fithian recorded a winter day at Nomini Hall in Virginia: after breakfast, the group danced minuets and country dances until 2 p.m. They resumed after dinner, then played a game before supper by candlelight.",
-  "tiny_fact": "Octopuses have three hearts: two pump blood to the gills for oxygen, while the third circulates oxygenated blood through the rest of the body.",
-  "thought": "You do not have to make today remarkable for it to have been enough.",
+  "current_or_history": "On December 19, 1843, the first issue of Charles Dickens’s A Christmas Carol was published. Dickens wrote the little ghost story in six weeks, and its first run of 6,000 copies sold out in a day.",
+  "tiny_fact": "Naked mole-rats can move each of their two lower front teeth independently, rather like tiny chopsticks. In their underground colonies, they also clear shared tunnels by rearranging objects that block the route.",
+  "thought": "Not every good turn is grand; sometimes it is simply choosing to spend the day looking.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "Trust for Public Land",
-      "descriptor": "December 15, 2026 announcement of the 7,539-acre Tahoe Martis Headwaters acquisition for public recreation and ecological restoration.",
-      "url": "https://www.tpl.org/media-room/conservation-groups-and-u-s-forest-service-announce-protection-of-7539-acres-near-lake-tahoe?form=FUNXTAKHPKT"
+      "name": "The Washington Post",
+      "descriptor": "December 19, 2026 report based on interviews with Buddy’s family and the man who found him.",
+      "url": "https://www.washingtonpost.com/lifestyle/2026/12/19/man-had-stroke-his-dog-trapped-days-was-finally-rescued/"
     },
     {
       "block": "current_or_history",
-      "name": "Colonial Williamsburg Digital Library",
-      "descriptor": "Transcription and contextualization of Philip Vickers Fithian’s December 18, 1773 diary entry.",
-      "url": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR0043.xml"
+      "name": "Library of Congress",
+      "descriptor": "Rare Book and Special Collections Division note on the 1843 first edition and its publication history.",
+      "url": "https://blogs.loc.gov/bibliomania/2026/12/16/a-christmas-carol-bibliography-bah-humbug/"
     },
     {
       "block": "tiny_fact",
-      "name": "NOAA Ocean Service",
-      "descriptor": "Explanation of the three distinct roles of an octopus’s hearts.",
-      "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html"
+      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
+      "descriptor": "Keeper-reviewed guide to naked mole-rat anatomy and colony behavior.",
+      "url": "https://nationalzoo.si.edu/webcams/naked-mole-rat-cam"
     }
   ]
 }
