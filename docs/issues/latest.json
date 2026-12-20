@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-12-19",
-  "good_thing": "(Southfield, Michigan): After Michael Smith was hospitalized following a stroke, his family could not locate his van, with his Manchester terrier Buddy inside. Michael Clark set aside a day of delivery work to search after seeing their appeal, found the van at a hotel five days later, and Buddy was healthy enough to visit Smith in the hospital on December 16.",
+  "issue_id": "2026-12-20",
+  "good_thing": "(Vichada, Colombia): Nineteen adult, reproductive Orinoco crocodiles have been reintroduced to the Tomo River in El Tuparro National Natural Park. Their return followed more than a decade of scientific, veterinary and community work, including quarantine and health checks before release.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 19, 1843, the first issue of Charles Dickens’s A Christmas Carol was published. Dickens wrote the little ghost story in six weeks, and its first run of 6,000 copies sold out in a day.",
-  "tiny_fact": "Naked mole-rats can move each of their two lower front teeth independently, rather like tiny chopsticks. In their underground colonies, they also clear shared tunnels by rearranging objects that block the route.",
-  "thought": "Not every good turn is grand; sometimes it is simply choosing to spend the day looking.",
+  "current_or_history": "On December 20, 1790, a water-powered cotton mill began operating beside the Blackstone River in Pawtucket, Rhode Island. Its builder, Samuel Slater, had trained in England with a partner of inventor Richard Arkwright before leaving Britain with textile know-how despite a prohibition on such emigration.",
+  "tiny_fact": "An octopus has three hearts: two pump blood through its gills, and one circulates it around the body. The circulating heart stops while the animal swims, which helps explain why octopuses often crawl along the seafloor.",
+  "thought": "You do not have to make every quiet day prove its worth.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "The Washington Post",
-      "descriptor": "December 19, 2026 report based on interviews with Buddy’s family and the man who found him.",
-      "url": "https://www.washingtonpost.com/lifestyle/2026/12/19/man-had-stroke-his-dog-trapped-days-was-finally-rescued/"
+      "name": "Parques Nacionales Naturales de Colombia",
+      "descriptor": "Official report on the reintroduction of 19 adult Orinoco crocodiles to the Tomo River.",
+      "url": "https://www.parquesnacionales.gov.co/sala-prensa/noticias/liberamos-19-cocodrilos-del-orinoco-en-el-pnn-el-tuparro/"
     },
     {
       "block": "current_or_history",
       "name": "Library of Congress",
-      "descriptor": "Rare Book and Special Collections Division note on the 1843 first edition and its publication history.",
-      "url": "https://blogs.loc.gov/bibliomania/2026/12/16/a-christmas-carol-bibliography-bah-humbug/"
+      "descriptor": "Today in History entry on Samuel Slater and the Pawtucket cotton mill.",
+      "url": "https://www.loc.gov/item/today-in-history/december-20?loclr=eatod"
     },
     {
       "block": "tiny_fact",
-      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
-      "descriptor": "Keeper-reviewed guide to naked mole-rat anatomy and colony behavior.",
-      "url": "https://nationalzoo.si.edu/webcams/naked-mole-rat-cam"
+      "name": "Shedd Aquarium",
+      "descriptor": "Explainer on octopus circulation and why swimming is exhausting.",
+      "url": "https://www.sheddaquarium.org/stories/eight-strange-and-wonderful-facts-about-octopuses"
     }
   ]
 }

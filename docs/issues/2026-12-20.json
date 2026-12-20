@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-20",
+  "good_thing": "(Vichada, Colombia): Nineteen adult, reproductive Orinoco crocodiles have been reintroduced to the Tomo River in El Tuparro National Natural Park. Their return followed more than a decade of scientific, veterinary and community work, including quarantine and health checks before release.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 20, 1790, a water-powered cotton mill began operating beside the Blackstone River in Pawtucket, Rhode Island. Its builder, Samuel Slater, had trained in England with a partner of inventor Richard Arkwright before leaving Britain with textile know-how despite a prohibition on such emigration.",
+  "tiny_fact": "An octopus has three hearts: two pump blood through its gills, and one circulates it around the body. The circulating heart stops while the animal swims, which helps explain why octopuses often crawl along the seafloor.",
+  "thought": "You do not have to make every quiet day prove its worth.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "Parques Nacionales Naturales de Colombia",
+      "descriptor": "Official report on the reintroduction of 19 adult Orinoco crocodiles to the Tomo River.",
+      "url": "https://www.parquesnacionales.gov.co/sala-prensa/noticias/liberamos-19-cocodrilos-del-orinoco-en-el-pnn-el-tuparro/"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Library of Congress",
+      "descriptor": "Today in History entry on Samuel Slater and the Pawtucket cotton mill.",
+      "url": "https://www.loc.gov/item/today-in-history/december-20?loclr=eatod"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Shedd Aquarium",
+      "descriptor": "Explainer on octopus circulation and why swimming is exhausting.",
+      "url": "https://www.sheddaquarium.org/stories/eight-strange-and-wonderful-facts-about-octopuses"
+    }
+  ]
+}
