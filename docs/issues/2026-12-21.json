@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-21",
+  "good_thing": "(South Point, Ohio): On December 19, volunteers and community members gathered at Tri-State Worship Center, climbed aboard the town’s first fire truck, and rode through South Point singing carols. The outing was meant to reach neighbors who might be having a hard evening and make new community connections.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 21, 1891, James Naismith’s class played the first game of basketball in Springfield, Massachusetts. Eighteen players took the floor, nine to a side, and the final score was 1–0.",
+  "tiny_fact": "The December solstice marks the moment when the Northern Hemisphere is tilted farthest away from the Sun, bringing its shortest day and longest night of the year.",
+  "thought": "You do not have to make the darkest day feel bright; a small light will do.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "WSAZ",
+      "descriptor": "Local report on South Point’s community caroling outing, published December 20, 2026.",
+      "url": "https://www.wsaz.com/2026/12/21/christmas-carolers-spread-community-cheer/"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Naismith Basketball Hall of Fame",
+      "descriptor": "History of the first basketball game, including its date, 18 players, and 1–0 score.",
+      "url": "https://www.hoophall.com/hall-of-famers/first-team"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "NASA Science",
+      "descriptor": "Explanation of the December solstice and the seasonal tilt.",
+      "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/tropical-solstice-shadows/"
+    }
+  ]
+}
