@@ -1,28 +1,28 @@
 {
-  "issue_id": "2026-12-22",
-  "good_thing": "(Near Lake Tahoe, California): A conservation coalition has permanently protected 7,539 acres of forest, meadow, and headwaters known as Tahoe Martis Headwaters, adding it to Tahoe National Forest. Land once vulnerable to high-end housing development now helps connect roughly 50,000 acres of open space for habitat, restoration, and future public recreation.",
+  "issue_id": "2026-12-23",
+  "good_thing": "(Palmyra Atoll, central Pacific): Two sihek, also known as Guam kingfishers, hatched at the Saint Louis Zoo have been released on Palmyra Atoll. The species has been extinct in the wild since 1988, and field teams have already seen the birds catching wild prey and exploring their new habitat.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 22, 1938, East London Museum curator Marjorie Courtenay-Latimer answered a trawler operator’s call about an unusual catch. At the dock, she spotted a strange blue fish and brought it back to the museum: a living coelacanth, from a group thought extinct for millions of years.",
-  "tiny_fact": "Wombats are the only known animals that excrete cubic feces. The cubes take shape in the lower intestine, where sections of gut wall have different stiffness, not at a square-shaped exit.",
-  "thought": "You do not have to make the whole day remarkable for it to have been enough.",
+  "current_or_history": "On December 23, 1954, surgeon Joseph Murray and his team carried out the first successful organ transplant at Boston’s Peter Bent Brigham Hospital. Richard Herrick, 23 and seriously ill with kidney disease, received a kidney from his identical twin Ronald; he later married one of his nurses, had two children, and lived another eight years.",
+  "tiny_fact": "Female wallabies can raise two joeys at different stages at once, with one in the pouch and an older one outside it. They can nurse both simultaneously with milk tailored to each joey’s nutritional needs.",
+  "thought": "You do not have to make the whole day meaningful for one small part of it to be good.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "Keep Tahoe Blue",
-      "descriptor": "December 15, 2026 report on the Tahoe Martis Headwaters acquisition and its conservation history",
-      "url": "https://www.keeptahoeblue.org/news/tahoe-martis-headwaters-two-decades-of-work-to-protect-lake-tahoe/"
+      "name": "Saint Louis Zoo",
+      "descriptor": "December 22, 2026 release on two zoo-hatched sihek joining a reintroduction effort on Palmyra Atoll.",
+      "url": "https://stlzoo.org/news/saint-louis-zoo-birds-released-into-the-wild-on-palmyra-atoll"
     },
     {
       "block": "current_or_history",
-      "name": "Linda Hall Library",
-      "descriptor": "Biographical account of Courtenay-Latimer’s December 22, 1938 coelacanth discovery",
-      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/marjorie-courtenay-latimer/"
+      "name": "Harvard Gazette",
+      "descriptor": "Historical account of the Herrick twins’ December 23, 1954 kidney transplant and Richard Herrick’s life afterward.",
+      "url": "https://news.harvard.edu/gazette/story/2012/11/transplant-pioneer-dies-at-93/"
     },
     {
       "block": "tiny_fact",
-      "name": "Georgia Tech School of Biological Sciences",
-      "descriptor": "Research explanation of how wombats produce cube-shaped feces",
-      "url": "https://biosciences.gatech.edu/news/studying-wombats-cubic-poop-0"
+      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
+      "descriptor": "Explainer on wallaby reproduction and simultaneous nursing of joeys at different stages.",
+      "url": "https://nationalzoo.si.edu/animals/news/meet-cute-rare-and-remarkable-babies-born-smithsonians-national-zoo-spring"
     }
   ]
 }

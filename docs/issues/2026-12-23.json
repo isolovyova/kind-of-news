@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-23",
+  "good_thing": "(Palmyra Atoll, central Pacific): Two sihek, also known as Guam kingfishers, hatched at the Saint Louis Zoo have been released on Palmyra Atoll. The species has been extinct in the wild since 1988, and field teams have already seen the birds catching wild prey and exploring their new habitat.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 23, 1954, surgeon Joseph Murray and his team carried out the first successful organ transplant at Boston’s Peter Bent Brigham Hospital. Richard Herrick, 23 and seriously ill with kidney disease, received a kidney from his identical twin Ronald; he later married one of his nurses, had two children, and lived another eight years.",
+  "tiny_fact": "Female wallabies can raise two joeys at different stages at once, with one in the pouch and an older one outside it. They can nurse both simultaneously with milk tailored to each joey’s nutritional needs.",
+  "thought": "You do not have to make the whole day meaningful for one small part of it to be good.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "Saint Louis Zoo",
+      "descriptor": "December 22, 2026 release on two zoo-hatched sihek joining a reintroduction effort on Palmyra Atoll.",
+      "url": "https://stlzoo.org/news/saint-louis-zoo-birds-released-into-the-wild-on-palmyra-atoll"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Harvard Gazette",
+      "descriptor": "Historical account of the Herrick twins’ December 23, 1954 kidney transplant and Richard Herrick’s life afterward.",
+      "url": "https://news.harvard.edu/gazette/story/2012/11/transplant-pioneer-dies-at-93/"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
+      "descriptor": "Explainer on wallaby reproduction and simultaneous nursing of joeys at different stages.",
+      "url": "https://nationalzoo.si.edu/animals/news/meet-cute-rare-and-remarkable-babies-born-smithsonians-national-zoo-spring"
+    }
+  ]
+}
