@@ -1,0 +1,40 @@
+{
+  "issue_id": "2026-12-24",
+  "good_thing": "(Southwest Colorado): Researchers at the University of Colorado Boulder have formally described the Miipʉvʉchi shrew, a previously unknown land-mammal species from the San Juan Mountains. The paper documents nine specimens from two sites, and its Ute-derived name means “tiny.” A small new neighbor, carefully noticed.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 24, 1914, unofficial Christmas truces began in parts of the Western Front. In some places, British and German soldiers left their trenches, shook hands, and traded cigarettes and jokes. The pauses were local rather than a general ceasefire, which makes the recognition feel especially human.",
+  "tiny_fact": "Flamingos are born with light gray feathers. Their familiar pink or orange color develops from pigments in foods such as algae and shrimp.",
+  "thought": "You do not have to make the day perfect for it to contain something good.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "Journal of Mammalogy",
+      "descriptor": "Primary paper describing Sorex miipuvuchi, including its specimens, range, and name.",
+      "url": "https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag112/9230146?searchresult=1"
+    },
+    {
+      "block": "good_thing",
+      "name": "University of Colorado Boulder",
+      "descriptor": "Report on the discovery and the shrew’s San Juan Mountains habitat.",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades?oijoa="
+    },
+    {
+      "block": "current_or_history",
+      "name": "Library of Congress",
+      "descriptor": "Research guide to contemporary coverage of the 1914 Christmas Truce.",
+      "url": "https://guides.loc.gov/chronicling-america-wwi-christmas-truce/introduction?loclr=blogser"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Associated Press",
+      "descriptor": "Historical account confirming spontaneous truces began on December 24, 1914.",
+      "url": "https://apnews.com/article/34ce6ba38bb904e48192807edd713625"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
+      "descriptor": "Educational material explaining flamingos’ gray-to-pink or orange feather coloration.",
+      "url": "https://nationalzoo.si.edu/education/animal-poetry-challenge"
+    }
+  ]
+}
