@@ -1,28 +1,34 @@
 {
-  "issue_id": "2026-12-25",
-  "good_thing": "(Snoqualmie Pass, Washington): On December 21, Washington Search and Rescue volunteers retrieved a small, shivering kitten from a narrow space beneath an Interstate 90 overpass during heavy snow. The couple who alerted the team took her to a veterinarian, where she was found healthy, about 8–10 weeks old, and later eating and resting comfortably.",
+  "issue_id": "2026-12-26",
+  "good_thing": "(Miami, Florida): Sylvester Hearns graduated from the Miami Rescue Mission’s program and now cooks at its Caring Place. Local 10 reported that he helps prepare hundreds of meals a day for others, returning care in the most practical form: lunch.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 25, 1914, unofficial Christmas truces sprang up in parts of the Western Front. Carols crossing No Man’s Land prompted greetings, and in some places soldiers met to exchange cigarettes, cigars, names, and addresses. It was a spontaneous, local pause rather than a formal or universal ceasefire.",
-  "tiny_fact": "Octopuses and other cephalopods have three hearts. Two send oxygen-depleted blood to the gills, while the third pumps oxygenated blood around the body; their copper-based hemocyanin makes their blood blue.",
-  "thought": "You do not have to make today extraordinary for it to be enough.",
+  "current_or_history": "On December 26, 1908, Galveston boxer Jack Johnson defeated defending champion Tommy Burns in Sydney to become the first Black world heavyweight champion. Surviving film fragments show Johnson smiling and striking proud poses for a crowd of about 20,000 during the 14-round bout.",
+  "tiny_fact": "Honey bees can give one another map-like directions. In a waggle dance, the length of the waggling run signals roughly how far away food is, while its angle indicates the direction relative to the sun.",
+  "thought": "You do not have to make the whole day meaningful; one useful, kind thing is plenty.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "Washington Search and Rescue",
-      "descriptor": "First-hand account of the kitten’s December 21 rescue and veterinary follow-up.",
-      "url": "https://wasart.org/wasart-stories/the-kitten-on-snoqualmie-pass/"
+      "name": "WPLG Local 10",
+      "descriptor": "December 25 report on Sylvester Hearns, a Miami Rescue Mission program graduate who now cooks at The Caring Place.",
+      "url": "https://www.local10.com/news/local/2026/12/25/miami-rescue-mission-cook-gives-back-after-graduating-from-its-program/"
     },
     {
       "block": "current_or_history",
-      "name": "National WWI Museum and Memorial",
-      "descriptor": "Curated overview of the localized 1914 Christmas Truce and its contemporary evidence.",
-      "url": "https://exhibitions.theworldwar.org/christmas-truce/introduction/essay-2/"
+      "name": "Smithsonian National Museum of African American History and Culture",
+      "descriptor": "Date and significance of Johnson’s 1908 title win over Tommy Burns.",
+      "url": "https://nmaahc.si.edu/explore/stories/jack-johnson-heavyweight-boxer-defied-america"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Australia’s Screen Online",
+      "descriptor": "Curator notes on surviving footage, the crowd, 14 rounds, and Johnson’s on-camera manner.",
+      "url": "https://aso.gov.au/titles/historical/boxing-1908-johnson-vs-burns/notes/"
     },
     {
       "block": "tiny_fact",
-      "name": "Smithsonian Ocean",
-      "descriptor": "Smithsonian explainer on cephalopod anatomy and circulation.",
-      "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+      "name": "NC State Extension",
+      "descriptor": "University extension explanation of how waggle dances encode distance and direction.",
+      "url": "https://content.ces.ncsu.edu/honey-bee-dance-language"
     }
   ]
 }
