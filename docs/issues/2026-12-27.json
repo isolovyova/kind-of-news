@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-27",
+  "good_thing": "(Kent, Washington): On Christmas Day, Nana’s Southern Kitchen gave out 1,500 free meals with help from the Kent Food Bank, restaurant staff, family members and volunteers. It was the restaurant’s seventh annual Christmas giveaway, making a holiday meal a little more reachable for its neighbors.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 27, 1968, Apollo 8 splashed down in the Pacific at 10:51 a.m. EST, safely ending humanity’s first crewed mission to orbit the Moon. Frank Borman, Jim Lovell and Bill Anders reached the recovery ship USS Yorktown at 12:20 p.m., after waiting in their capsule for sunrise.",
+  "tiny_fact": "Each flamingo chick has its own distinctive cheep, helping its parents find it in a crowd. Smithsonian keepers say the recognition bond forms when a parent first hears its chick.",
+  "thought": "You do not have to make the whole day meaningful for one small part of it to matter.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "NBC Palm Springs",
+      "descriptor": "December 26, 2026 report on Nana’s Southern Kitchen’s Christmas Day distribution of 1,500 meals in Kent, Washington.",
+      "url": "https://www.nbcpalmsprings.com/ca-us-and-world/2026/12/26/washington-restaurant-distributes-1500-meals-to-those-in-need-on-christmas"
+    },
+    {
+      "block": "current_or_history",
+      "name": "NASA",
+      "descriptor": "Official Apollo 8 mission details, including the splashdown time, recovery ship and crew’s arrival aboard USS Yorktown.",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-8-mission-details/"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
+      "descriptor": "Animal-care report explaining that flamingo chicks have individually distinctive calls used by parents for recognition.",
+      "url": "https://nationalzoo.si.edu/animals/news/baby-elephants-flirting-pandas-and-more-animal-care-highlights-smithsonians-national"
+    }
+  ]
+}

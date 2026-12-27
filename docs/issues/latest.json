@@ -1,34 +1,28 @@
 {
-  "issue_id": "2026-12-26",
-  "good_thing": "(Miami, Florida): Sylvester Hearns graduated from the Miami Rescue Mission’s program and now cooks at its Caring Place. Local 10 reported that he helps prepare hundreds of meals a day for others, returning care in the most practical form: lunch.",
+  "issue_id": "2026-12-27",
+  "good_thing": "(Kent, Washington): On Christmas Day, Nana’s Southern Kitchen gave out 1,500 free meals with help from the Kent Food Bank, restaurant staff, family members and volunteers. It was the restaurant’s seventh annual Christmas giveaway, making a holiday meal a little more reachable for its neighbors.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 26, 1908, Galveston boxer Jack Johnson defeated defending champion Tommy Burns in Sydney to become the first Black world heavyweight champion. Surviving film fragments show Johnson smiling and striking proud poses for a crowd of about 20,000 during the 14-round bout.",
-  "tiny_fact": "Honey bees can give one another map-like directions. In a waggle dance, the length of the waggling run signals roughly how far away food is, while its angle indicates the direction relative to the sun.",
-  "thought": "You do not have to make the whole day meaningful; one useful, kind thing is plenty.",
+  "current_or_history": "On December 27, 1968, Apollo 8 splashed down in the Pacific at 10:51 a.m. EST, safely ending humanity’s first crewed mission to orbit the Moon. Frank Borman, Jim Lovell and Bill Anders reached the recovery ship USS Yorktown at 12:20 p.m., after waiting in their capsule for sunrise.",
+  "tiny_fact": "Each flamingo chick has its own distinctive cheep, helping its parents find it in a crowd. Smithsonian keepers say the recognition bond forms when a parent first hears its chick.",
+  "thought": "You do not have to make the whole day meaningful for one small part of it to matter.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "WPLG Local 10",
-      "descriptor": "December 25 report on Sylvester Hearns, a Miami Rescue Mission program graduate who now cooks at The Caring Place.",
-      "url": "https://www.local10.com/news/local/2026/12/25/miami-rescue-mission-cook-gives-back-after-graduating-from-its-program/"
+      "name": "NBC Palm Springs",
+      "descriptor": "December 26, 2026 report on Nana’s Southern Kitchen’s Christmas Day distribution of 1,500 meals in Kent, Washington.",
+      "url": "https://www.nbcpalmsprings.com/ca-us-and-world/2026/12/26/washington-restaurant-distributes-1500-meals-to-those-in-need-on-christmas"
     },
     {
       "block": "current_or_history",
-      "name": "Smithsonian National Museum of African American History and Culture",
-      "descriptor": "Date and significance of Johnson’s 1908 title win over Tommy Burns.",
-      "url": "https://nmaahc.si.edu/explore/stories/jack-johnson-heavyweight-boxer-defied-america"
-    },
-    {
-      "block": "current_or_history",
-      "name": "Australia’s Screen Online",
-      "descriptor": "Curator notes on surviving footage, the crowd, 14 rounds, and Johnson’s on-camera manner.",
-      "url": "https://aso.gov.au/titles/historical/boxing-1908-johnson-vs-burns/notes/"
+      "name": "NASA",
+      "descriptor": "Official Apollo 8 mission details, including the splashdown time, recovery ship and crew’s arrival aboard USS Yorktown.",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-8-mission-details/"
     },
     {
       "block": "tiny_fact",
-      "name": "NC State Extension",
-      "descriptor": "University extension explanation of how waggle dances encode distance and direction.",
-      "url": "https://content.ces.ncsu.edu/honey-bee-dance-language"
+      "name": "Smithsonian’s National Zoo and Conservation Biology Institute",
+      "descriptor": "Animal-care report explaining that flamingo chicks have individually distinctive calls used by parents for recognition.",
+      "url": "https://nationalzoo.si.edu/animals/news/baby-elephants-flirting-pandas-and-more-animal-care-highlights-smithsonians-national"
     }
   ]
 }
