@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-28",
+  "good_thing": "(Buffalo, Minnesota): On December 23, Gabby and Andrew Ryski found two people stranded on top of their car after it slid into Pelican Lake and broke through the ice about 15 feet from shore. Andrew used a ladder from his truck as a bridge to shore, and the Wright County Sheriff’s Office said no one was hurt. A very practical use for carrying a ladder.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 28, 1895, the Lumière company held a paid public Cinématographe screening at the Grand Café in Paris. Institut Lumière records 33 paid admissions that opening night, a small first audience for what would become cinema.",
+  "tiny_fact": "Cephalopods, including octopuses, have three hearts. Roughly two-thirds of their neurons are in their arms rather than their heads.",
+  "thought": "You do not have to make the whole day meaningful; one useful, pleasant moment will do.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "CBS News Minnesota",
+      "descriptor": "Local report citing the Wright County Sheriff’s Office on the Pelican Lake rescue and absence of injuries.",
+      "url": "https://www.cbsnews.com/minnesota/news/good-samaritans-rescue-people-from-car-in-frozen-lake/?intcid=CNR-01-0623"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Institut Lumière",
+      "descriptor": "Museum account of the December 28, 1895 paid public screening, including the 33 paid entries.",
+      "url": "https://www.institut-lumiere.org/musee-lumiere-fr"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Smithsonian Ocean",
+      "descriptor": "Smithsonian National Museum of Natural History explainer on cephalopod anatomy and nervous systems.",
+      "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+    }
+  ]
+}
