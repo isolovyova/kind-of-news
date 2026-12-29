@@ -1,0 +1,28 @@
+{
+  "issue_id": "2026-12-29",
+  "good_thing": "(Brooklyn, New York): AMA Animal Rescue had paused intake after emergency veterinary bills left it more than $90,000 in debt. Now, a longtime supporter has pledged to match the first $100,000 raised, and the rescue is planning a low-cost veterinary clinic and pet pantry. A hard patch is becoming a practical way to help more neighbors keep their animals cared for.",
+  "current_header": "on_this_day",
+  "current_or_history": "On December 29, 1845, Congress approved the joint resolution admitting Texas to the United States. It placed Texas on equal footing with the original states and allowed it to choose two representatives until representation could be apportioned by census.",
+  "tiny_fact": "An octopus has eight arms and no tentacles. Its arms have suction cups along their length; squid and cuttlefish have eight arms plus two specialized prey-catching tentacles.",
+  "thought": "A little steadiness can be a perfectly good plan for the day.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "CBS News New York",
+      "descriptor": "December 28, 2026 report on AMA Animal Rescue’s matching pledge and planned low-cost clinic and pet pantry",
+      "url": "https://www.cbsnews.com/newyork/news/brooklyn-animal-rescue-low-cost-veterinary-clinic-pet-pantry/?intcid=CNR-01-0623"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Library of Congress",
+      "descriptor": "Digitized text of the December 29, 1845 Joint Resolution for the Admission of the State of Texas into the Union",
+      "url": "https://tile.loc.gov/storage-services/service/ll/llsl/llsl-c29/llsl-c29.pdf#page=134"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "Monterey Bay Aquarium",
+      "descriptor": "Cephalopod anatomy explainer distinguishing octopus arms from squid and cuttlefish tentacles",
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/cephalopods"
+    }
+  ]
+}
