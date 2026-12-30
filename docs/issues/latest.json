@@ -1,28 +1,34 @@
 {
-  "issue_id": "2026-12-29",
-  "good_thing": "(Brooklyn, New York): AMA Animal Rescue had paused intake after emergency veterinary bills left it more than $90,000 in debt. Now, a longtime supporter has pledged to match the first $100,000 raised, and the rescue is planning a low-cost veterinary clinic and pet pantry. A hard patch is becoming a practical way to help more neighbors keep their animals cared for.",
+  "issue_id": "2026-12-30",
+  "good_thing": "(Alexandria, Virginia): Mimi, one of the Animal Welfare League of Alexandria’s longest-staying cats, was adopted by a longtime shelter volunteer after more than 1,235 days in care. The shelter says its average stay is about 14 days, making Mimi’s long-awaited trip home especially sweet.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 29, 1845, Congress approved the joint resolution admitting Texas to the United States. It placed Texas on equal footing with the original states and allowed it to choose two representatives until representation could be apportioned by census.",
-  "tiny_fact": "An octopus has eight arms and no tentacles. Its arms have suction cups along their length; squid and cuttlefish have eight arms plus two specialized prey-catching tentacles.",
-  "thought": "A little steadiness can be a perfectly good plan for the day.",
+  "current_or_history": "On December 30, 1919, the Smithsonian published Robert H. Goddard’s “A Method of Reaching Extreme Altitudes,” which it calls foundational to theoretical rocketry. A $5,000 Hodgkins Fund grant had helped Goddard continue the experiments that led to the first modern rocket.",
+  "tiny_fact": "Cephalopods have three hearts. Two send oxygen-depleted blood to the gills, while a third pumps oxygenated blood around the body, and their copper-based hemocyanin gives that blood its blue color.",
+  "thought": "Some good things take the scenic route.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "CBS News New York",
-      "descriptor": "December 28, 2026 report on AMA Animal Rescue’s matching pledge and planned low-cost clinic and pet pantry",
-      "url": "https://www.cbsnews.com/newyork/news/brooklyn-animal-rescue-low-cost-veterinary-clinic-pet-pantry/?intcid=CNR-01-0623"
+      "name": "Animal Welfare League of Alexandria on Nextdoor",
+      "descriptor": "Primary announcement of Mimi’s adoption after more than 1,235 days in care.",
+      "url": "https://nextdoor.com/pages/animal-welfare-league-of-alexandria/"
+    },
+    {
+      "block": "good_thing",
+      "name": "The Zebra",
+      "descriptor": "Local reporting on Mimi’s December 30 adoption and long shelter stay.",
+      "url": "https://thezebra.org/2026/12/30/mimi-the-cat-alexandria-adopted-after-three-years/"
     },
     {
       "block": "current_or_history",
-      "name": "Library of Congress",
-      "descriptor": "Digitized text of the December 29, 1845 Joint Resolution for the Admission of the State of Texas into the Union",
-      "url": "https://tile.loc.gov/storage-services/service/ll/llsl/llsl-c29/llsl-c29.pdf#page=134"
+      "name": "Smithsonian Institution Archives",
+      "descriptor": "Date-specific account of Goddard’s 1919 publication and Smithsonian support for his rocket research.",
+      "url": "https://siarchives.si.edu/history/this-day-smithsonian-history/december"
     },
     {
       "block": "tiny_fact",
-      "name": "Monterey Bay Aquarium",
-      "descriptor": "Cephalopod anatomy explainer distinguishing octopus arms from squid and cuttlefish tentacles",
-      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/cephalopods"
+      "name": "Smithsonian Ocean",
+      "descriptor": "Explanation of cephalopod circulation and copper-based blue blood.",
+      "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
     }
   ]
 }
