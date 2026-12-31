@@ -1,34 +1,28 @@
 {
-  "issue_id": "2026-12-30",
-  "good_thing": "(Alexandria, Virginia): Mimi, one of the Animal Welfare League of Alexandria’s longest-staying cats, was adopted by a longtime shelter volunteer after more than 1,235 days in care. The shelter says its average stay is about 14 days, making Mimi’s long-awaited trip home especially sweet.",
+  "issue_id": "2026-12-31",
+  "good_thing": "(Sanford, Florida): After weeks of flooding closed the Central Florida Zoo & Botanical Gardens, the zoo announced it would reopen today from 9 a.m. to 4 p.m. Animals affected by flooded habitats were moved to dry areas on site and remained with the animal-care team.",
   "current_header": "on_this_day",
-  "current_or_history": "On December 30, 1919, the Smithsonian published Robert H. Goddard’s “A Method of Reaching Extreme Altitudes,” which it calls foundational to theoretical rocketry. A $5,000 Hodgkins Fund grant had helped Goddard continue the experiments that led to the first modern rocket.",
-  "tiny_fact": "Cephalopods have three hearts. Two send oxygen-depleted blood to the gills, while a third pumps oxygenated blood around the body, and their copper-based hemocyanin gives that blood its blue color.",
-  "thought": "Some good things take the scenic route.",
+  "current_or_history": "On December 31, 1907, Times Square held its first ball drop. The original ball was five feet wide, weighed 700 pounds, and shone with 100 bulbs as 35°F air and 20-mph west winds met the crowd at midnight.",
+  "tiny_fact": "Whales and dolphins can sleep with one hemisphere of the brain at a time. This lets them keep swimming, breathing, and aware of their surroundings, sometimes with one eye open.",
+  "thought": "You do not have to make the whole year meaningful before midnight.",
   "sources": [
     {
       "block": "good_thing",
-      "name": "Animal Welfare League of Alexandria on Nextdoor",
-      "descriptor": "Primary announcement of Mimi’s adoption after more than 1,235 days in care.",
-      "url": "https://nextdoor.com/pages/animal-welfare-league-of-alexandria/"
-    },
-    {
-      "block": "good_thing",
-      "name": "The Zebra",
-      "descriptor": "Local reporting on Mimi’s December 30 adoption and long shelter stay.",
-      "url": "https://thezebra.org/2026/12/30/mimi-the-cat-alexandria-adopted-after-three-years/"
+      "name": "Central Florida Zoo & Botanical Gardens",
+      "descriptor": "Official flood-closure update, published December 28, 2026",
+      "url": "https://www.centralfloridazoo.org/zoo-closure-flooding-faq/"
     },
     {
       "block": "current_or_history",
-      "name": "Smithsonian Institution Archives",
-      "descriptor": "Date-specific account of Goddard’s 1919 publication and Smithsonian support for his rocket research.",
-      "url": "https://siarchives.si.edu/history/this-day-smithsonian-history/december"
+      "name": "NOAA National Centers for Environmental Information",
+      "descriptor": "Historical account of the first Times Square ball drop and its weather",
+      "url": "https://www.ncei.noaa.gov/news/historical-holiday-weather-new-years-eve-1907"
     },
     {
       "block": "tiny_fact",
-      "name": "Smithsonian Ocean",
-      "descriptor": "Explanation of cephalopod circulation and copper-based blue blood.",
-      "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+      "name": "NOAA Fisheries",
+      "descriptor": "Explanation of unihemispheric sleep in whales and dolphins",
+      "url": "https://www.fisheries.noaa.gov/pacific-islands/endangered-species-conservation/question-week-dolphins-and-whales-high-seas"
     }
   ]
 }
