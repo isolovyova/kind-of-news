@@ -1,0 +1,28 @@
+{
+  "issue_id": "2027-01-01",
+  "good_thing": "(Staunton, Illinois): The Staunton Lions Club’s Secret Santa drive provided food certificates for Christmas meals to 77 local families. It also gave several gifts to 74 children, with residents, businesses, and volunteers helping gather donations.",
+  "current_header": "on_this_day",
+  "current_or_history": "On January 1, 1903, Isabella Stewart Gardner opened Fenway Court, now the Isabella Stewart Gardner Museum, with a gala concert. Several hundred guests heard Bach, Mozart, Chausson, and Schumann, performed by Boston Symphony Orchestra members and singers from the Cecilia Society.",
+  "tiny_fact": "Saturn is the only planet in the solar system with an average density lower than water. In an imaginary bathtub big enough to hold it, NASA says, the gas giant would float.",
+  "thought": "A new year does not need to be solved today; it can simply be met kindly.",
+  "sources": [
+    {
+      "block": "good_thing",
+      "name": "Staunton Star-Times",
+      "descriptor": "December 30, 2026 local report on the Lions Club Secret Santa program",
+      "url": "https://www.stauntonstartimes.com/story/2026/12/30/news/lions-club-secret-santa-program-brings-holiday-cheer-to-local-families/9180.html"
+    },
+    {
+      "block": "current_or_history",
+      "name": "Isabella Stewart Gardner Museum",
+      "descriptor": "Museum history of its January 1, 1903 opening concert",
+      "url": "https://www.gardnermuseum.org/about/history-music"
+    },
+    {
+      "block": "tiny_fact",
+      "name": "NASA Science",
+      "descriptor": "Saturn facts, including its average density",
+      "url": "https://science.nasa.gov/saturn/facts/?intent=121"
+    }
+  ]
+}
